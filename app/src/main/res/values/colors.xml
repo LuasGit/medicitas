@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="cian_brillante">#21FCD9</color>
+    <color name="teal_medio">#42C9B3</color>
+    <color name="teal_oscuro">#50968B</color>
+    <color name="carbon_claro">#49635F</color>
+    <color name="carbon_profundo">#2C3332</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="bg_light">#F5F5F5</color>
+</resources>

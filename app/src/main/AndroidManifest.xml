@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.auth.RegistroPacienteActivity" android:exported="false" />
+        <activity android:name=".ui.paciente.PanelPacienteActivity" android:exported="false" />
+        <activity android:name=".ui.paciente.ReservaCitaActivity" android:exported="false" />
+        <activity android:name=".ui.admin.PanelAdminActivity" android:exported="false" />
+        <activity android:name=".ui.admin.AltaProfesionalActivity" android:exported="false" />
+        <activity android:name=".ui.admin.ListaProfesionalesActivity" android:exported="false" />
+        <activity android:name=".ui.profesional.PanelProfesionalActivity" android:exported="false" />
+        <activity android:name=".ui.paciente.MisCitasActivity" android:exported="false" />
+        <activity android:name=".ui.profesional.AgendaProfesionalActivity" android:exported="false" />
+        <activity android:name=".ui.profesional.DetalleCitaProfActivity" android:exported="false" />
+        <activity android:name=".ui.admin.ListaPacientesActivity" android:exported="false" />
+        <activity android:name=".ui.admin.CitasActivasActivity" android:exported="false" />
+        <activity android:name=".ui.admin.ReportesActivity" android:exported="false" />
+        <activity android:name=".ui.profesional.CitasHoyActivity" android:exported="false" />
+        <activity android:name=".ui.profesional.MisPacientesProfActivity" android:exported="false" />
+        <activity android:name=".ui.profesional.PerfilProfesionalActivity" android:exported="false" />
+        <activity android:name=".ui.paciente.PerfilPacienteActivity" android:exported="false" />
+        <activity android:name=".ui.paciente.HistorialPacienteActivity" android:exported="false" />
+    </application>
+
+</manifest>

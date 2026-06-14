@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MediCitas</string>
+
+    <string name="com_auth0_client_id">DZLkl17ePWOJyZBWFnJ5JXOp3gMrODY1</string>
+
+    <string name="com_auth0_domain">dev-hczymtmezj5xb2gk.us.auth0.com</string>
+</resources>
